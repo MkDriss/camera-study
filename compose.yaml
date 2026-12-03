@@ -6,7 +6,7 @@ services:
   camera-study:
     build: .
     image: camera-study:latest
-    ports:
+#    ports:
       # host:container. Write "127.0.0.1:8876:8080" instead to keep it reachable
       # only from your own machine (local tests).
       # - "8876:8080"
