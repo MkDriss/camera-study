@@ -9,7 +9,7 @@ services:
     ports:
       # host:container. Write "127.0.0.1:8876:8080" instead to keep it reachable
       # only from your own machine (local tests).
-      - "8876:8080"
+      # - "8876:8080"
     restart: unless-stopped
     security_opt:
       # The process can never gain more privileges than the non-root nginx user.
@@ -20,3 +20,8 @@ services:
       interval: 30s
       timeout: 3s
       retries: 3
+
+networks:
+  proxy:
+    external: true
+
